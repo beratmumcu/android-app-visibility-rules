@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">App visibility rules</string>
+    <string name="intro">Simulated foreground events · Game hides the sprite · Video pins it</string>
+    <string name="sprite">Sprite</string>
+    <string name="choose_home">Home</string>
+    <string name="choose_game">Game · Hide</string>
+    <string name="choose_video">Video · Pin</string>
+    <string name="advance_time">Advance 5 minutes with no new event</string>
+    <string name="simulate_access">Simulate Usage Access</string>
+    <string name="no_access">Usage Access disabled · Sprite visible</string>
+    <string name="waiting">Waiting for a foreground event</string>
+    <string name="sprite_visible">Sprite visible</string>
+    <string name="sprite_hidden">Sprite hidden</string>
+    <string name="sprite_pinned">Sprite pinned</string>
+    <string name="rule_status">%1$s · %2$s</string>
+</resources>
