@@ -2,6 +2,10 @@
 
 A small Kotlin Android sample for showing, hiding, or pinning a screen sprite based on the foreground app. It demonstrates how to retain the latest foreground decision when polling returns no new activity-resume event.
 
+![The simulator keeps the game hidden and the video app pinned during quiet polling intervals.](docs/foreground-rules.gif)
+
+The simulator keeps the game hidden and the video app pinned during quiet polling intervals.
+
 ## Try the simulator
 
 1. Select **Game · Hide** and advance five minutes without a new event. The sprite stays hidden.
